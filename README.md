@@ -22,6 +22,7 @@ The data from the Galaxy Zoo has its own definite labels based on its own criter
 - **requirements.txt**: Python packages needed to run the app.
 
 ## How to run
+You can use it clicking this link [galaxyidentifyer](https://galaxyidentifier.streamlit.app/) or download it and run it in your computer. 
 I used Python 3.13. From the project folder (Windows):
 
 ```
