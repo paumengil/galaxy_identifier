@@ -6,7 +6,9 @@ from io import StringIO as stringio
 import pathlib
 from pathlib import Path
 import altair as alt
-pathlib._local.PosixPath = pathlib.WindowsPath
+
+if platform.system() == "Windows":
+  pathlib._local.PosixPath = pathlib.WindowsPath
 
 
 st.markdown("# Galaxy identifier")
