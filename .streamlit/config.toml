@@ -1,0 +1,32 @@
+# Este archivo y con esta ruta es especifico para que lo lea streamlit. No se le puede cambiar ni el nombre ni la ubicacion
+
+
+# Seccion Tematica
+[theme]
+base = "dark"                         # solo admite "light" o "dark"
+
+# Fondo de "cielo nocturno" con tus dos colores como acentos
+backgroundColor = "#140C26"           # fondo de la pagina: violeta casi negro
+secondaryBackgroundColor = "#2A1F4D"  # cajas: zona de subida, desplegable...
+primaryColor = "#C064A8"              # botones y detalles
+textColor = "#F3EEFA"                 # blanco con un toque lila, cansa menos que el blanco puro
+borderColor = "#414288"               # en los bordes
+showWidgetBorder = true
+linkColor = "#9FA8FF"
+violetColor = "#B78BE0"               
+
+# Graficos: un color por clase, en orden alfabetico (ellipticals, spirals).
+
+chartCategoricalColors = ["#E8A55A", "#7B8CFF"]
+
+# Formas y letra
+baseRadius = "0.75rem"
+buttonRadius = "full"
+metricValueFontWeight = 700
+metricValueFontSize = "2.5rem"
+
+# Seccion barra lateral
+[theme.sidebar]
+backgroundColor = "#1E1538"
+secondaryBackgroundColor = "#414288"
+textColor = "#F3EEFA"

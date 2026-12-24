@@ -1,0 +1,19 @@
+# Este archivo y con esta ruta es específico para que lo lea stremlit. No se le puede cambiar ni el nombre ni la ubicación
+
+# Sección Temática
+[theme] 
+base = "#682D63" 
+primaryColor = "#682D63"  #los emoticonos se ponen solo al escribir el color
+backgroundColor = "#682D63" 
+secondaryBackgroundColor = "#414288"
+textColor =  "#FFFFFF"
+purpleColor = "#682D63"
+chartCategoricalColors = ["#414288"]
+metricValueFontWeight = 700
+metricValueFontSize = "2.5rem"
+
+# Sección barra lateral
+[theme.sidebar]
+backgroundColor = "#414288"
+textColor = "#FFFFFF"
+secondaryBackgroundColor = "#682D63"
